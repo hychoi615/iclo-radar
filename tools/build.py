@@ -87,7 +87,7 @@ tpl = (here / "template.html").read_text(encoding="utf-8")
 rep = [
     ("<title>Funding-Up Radar</title>", "<title>Funding-Up Radar ICLO</title>"),
     ("<b>Funding-Up Radar</b><span>펀딩업 레이더는 ICLO·KURIO에 맞는 정부 지원사업과 민간 투자·액셀러레이팅 공고를 매일 아침 체크하여 보여주는 브리핑 앱입니다.</span>",
-     "<b>Funding-Up Radar · ICLO</b><span>ICLO(덴탈 AI)에 맞는 정부 지원사업, 제주·서울 지역 공고, 해외 전시·IR, 민간 액셀러레이팅 공고를 골라 정리한 사내 공유용 브리핑입니다.</span>"),
+     "<b>Funding-Up Radar · ICLO</b><span>ICLO(덴탈 AI)에 맞는 정부 지원사업, 제주·서울 지역 공고, 해외 전시·IR, 민간 액셀러레이팅 공고를 골라 정리한 사내 공유용 브리핑입니다. 매주 월요일 오전 9시에 업데이트 됩니다.</span>"),
     ('<a href="#pipeline">지원 파이프라인</a>', ""),
 ]
 for a, b in rep:
