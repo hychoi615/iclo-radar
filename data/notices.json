@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-11-23",
   "notices": [
     {
       "id": 1,
@@ -19,23 +19,6 @@
       "verified_on": "2026-11-17"
     },
     {
-      "id": 2,
-      "title": "2027 JPMHC 연계 글로벌 IR 피칭 및 비즈니스 파트너링 참가기업 모집",
-      "org": "KOTRA·한국혁신의약품컨소시엄(KIMCo)",
-      "type": "해외 IR",
-      "summary": "2027.1.11~13 샌프란시스코. Biotech Showcase 피칭, 부스·1:1 파트너링, 빅파마·투자자 리셉션, FDA 규제 자문",
-      "amount": "부스·파트너링 무료 (항공·숙박 자부담)",
-      "condition": "항공·숙박 등 자부담",
-      "deadline": "2026-11-20",
-      "fit": "중",
-      "eligibility": "확인 필요",
-      "url": "https://kotra.or.kr/upload/2026/11/05/BM202611050000114163_0.pdf",
-      "why": "미국 헬스케어 투자자·파트너 접점. 다만 대상이 제약·바이오(신약·플랫폼) 중심이라 덴탈 AI 해당 여부 확인 필요",
-      "todo": "주관기관에 디지털헬스·의료AI 기업 신청 가능 여부 문의 후 신청서 이메일 제출 (11/20 18:00 마감, C레벨 참석 필수)",
-      "region": "전국",
-      "verified_on": "2026-11-17"
-    },
-    {
       "id": 3,
       "title": "제2회 메디컬코리아 국제의료광고제 출품작 공모",
       "org": "보건복지부·한국보건산업진흥원",
@@ -46,11 +29,11 @@
       "deadline": "2026-11-30",
       "fit": "중",
       "eligibility": "확인 필요",
-      "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=929&linkId=48950846&menuId=MENU01108&maxIndex=00489508879998&minIndex=00489498499998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+      "url": "https://www.medigatenews.com/news/2855933096",
       "why": "홈덴 브랜드 영상·인포그래픽을 의료 광고 수상 이력으로 연결할 수 있는 마케팅 기회",
       "todo": "기존 홈덴 영상·브랜드 자료 중 출품 후보 선정, 공식 홈페이지에서 출품 규격 확인 (11/30 마감)",
       "region": "전국",
-      "verified_on": "2026-11-17"
+      "verified_on": "2026-11-23"
     },
     {
       "id": 4,
@@ -204,6 +187,57 @@
       "todo": "필요 기술 수요가 생기면 신청, 지역 요건은 원문 확인",
       "region": "서울",
       "verified_on": "2026-11-17"
+    },
+    {
+      "id": 13,
+      "title": "2027 미국 바이오 전시회(BIO USA 2027) 한국관 참가기업 모집",
+      "org": "KOTRA·한국바이오협회",
+      "type": "전시·쇼케이스",
+      "summary": "2027.6.7~10 미국 Pennsylvania Convention Center, 한국관 32개사 내외, 바이어 리스트·통역·현장 상담",
+      "amount": "부스 임차·장치비 70% 이내 국고지원, 디렉토리 100%, 1CBM 편도 운송비 100% (신청금 550만원 선납)",
+      "condition": "바이오의약품·헬스케어·디지털서비스 등, 수출실적·경쟁력·전시적합성 평가, 정부·지자체 참가비 중복지원 불가",
+      "deadline": "2026-12-11",
+      "fit": "중",
+      "eligibility": "확인 필요",
+      "url": "https://kotra.or.kr/upload/2026/11/10/BM202611100000114678_0.pdf",
+      "why": "미국 진출 목표와 맞는 한국관, 품목에 헬스케어·디지털서비스 포함",
+      "todo": "KOTRA 해외전시팀에 덴탈 AI 앱·SaaS 참가 가능 여부 문의 후 무역투자24 신청·서류 제출·신청금 납부 (12/11 18:00 마감)",
+      "region": "전국",
+      "verified_on": "2026-11-23"
+    },
+    {
+      "id": 14,
+      "title": "2027년 상반기 KDB NextONE 14기 스타트업 모집",
+      "org": "한국산업은행 (운영 씨엔티테크)",
+      "type": "액셀러레이팅",
+      "summary": "직접투자·후속 투자유치(NextRound IR), 대·중견기업 사업연계(NextRise), 글로벌 네트워크 연계, 맞춤 보육",
+      "amount": "[확인 필요]",
+      "condition": "혁신성장산업 영위 창업 7년 이내 법인(마감일 기준 설립등기일), 개인사업자 불가, 지역 기수 중복 불가",
+      "deadline": "2026-12-18",
+      "fit": "중",
+      "eligibility": "확인 필요",
+      "url": "https://startuprecipe.co.kr/announcement/5841859",
+      "why": "업력 7년 이내 법인 조건 충족, 산업은행 투자·대기업 연계로 Pre-A 이후 투자유치에 활용",
+      "todo": "공고 별첨 혁신성장 공동기준 품목에 디지털헬스·의료 AI 해당 여부 확인 후 KDB NextONE 홈페이지 신청 (12/18 18:00 마감)",
+      "region": "전국",
+      "verified_on": "2026-11-23"
+    },
+    {
+      "id": 15,
+      "title": "MedTech Innovator 2027 Accelerator 참가기업 모집",
+      "org": "MedTech Innovator (미국 비영리 액셀러레이터)",
+      "type": "글로벌 보육",
+      "summary": "5개월 프로그램, 전략 파트너·임상·인허가 전문가 및 투자자 연결, 상업화 전략(인허가 경로·보험 급여) 지원",
+      "amount": "경진 상금 총 70만 달러 이상, 참가비 1.5만 달러(현금 또는 5만 달러 SAFE)",
+      "condition": "미국 시장 목표 의료기기·진단·디지털헬스 기업(전 세계), 초기~중기·임상 검증 단계, 창업자·C레벨 1명 전 기간 참여",
+      "deadline": "2026-12-01",
+      "fit": "중",
+      "eligibility": "확인 필요",
+      "url": "https://medtechinnovator.org/apply",
+      "why": "미국 진출과 인허가·보험 급여 전략을 함께 다루는 디지털헬스 특화 글로벌 액셀러레이터",
+      "todo": "참가비 조건 검토 후 지원서 작성 여부 결정 (12/1 마감, 현지 시각 [확인 필요])",
+      "region": "전국",
+      "verified_on": "2026-11-23"
     }
   ]
 }
